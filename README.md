@@ -1,8 +1,5 @@
 # 👋 Hi there, I'm Md Rubel Hosen
 
-<p align="center">
-  <img src="https://i.ibb.co.com/Fkb952Yx/Blue-and-Green-Simple-Software-Engineer-Linked-In-Banner.png" alt="Banner" width="100%">
-</p>
 
 <h3 align="center">🚀 Forward Deployed Engineer | Full-Stack Developer</h3>
 
